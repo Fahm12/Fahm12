@@ -1,34 +1,28 @@
 ### Fahmy Waleed
 
-AI engineer in Egypt. I build Arabic-first tools for accounting and retail data: reading invoices, answering questions from documents, and forecasting demand.
+I am an accountant at a distribution company in Kafr El-Sheikh, Egypt, and the tools in these repos are the ones my own work kept needing: something to read an Arabic invoice, something to clean an export full of Arabic-Indic digits, something to match a bank statement against the ledger.
 
-Open to AI/ML and data roles, remote or in Egypt.
+I finished a B.Sc. in artificial intelligence at Kafr El-Sheikh University in 2024, so my order was the other way round from most people's. The job came first, then the tools, then the reading.
 
-**Three you can click right now**
+Looking for a junior data or AI role, in Egypt or remote. [fahmyw194@gmail.com](mailto:fahmyw194@gmail.com)
 
-| Demo | What it shows |
-| --- | --- |
-| [Demand-forecasting dashboard](https://fahm12.github.io/retail-sales-forecasting/) | 60 SKUs over 73 days of real, anonymised exports: 20.8% lower error than the best baseline, then reorder points |
-| [Retail SQL dashboard](https://fahm12.github.io/retail-sales-sql/) | Star schema, reorder-point view and ABC analysis over the same data |
-| [Arabic review sentiment](https://fahm12.github.io/arabic-sentiment/) | Paste an Egyptian Arabic review, get positive or negative: macro F1 0.798 against 0.404 for always guessing the commonest class |
+Demos that run in the browser, nothing to install:
 
-**Three I would show first**
+- [Egyptian Arabic review sentiment](https://fahm12.github.io/arabic-sentiment/). Paste a review, get positive or negative. Macro F1 0.798, against 0.404 for always guessing the commonest class.
+- [Demand dashboard](https://fahm12.github.io/retail-sales-forecasting/). 60 SKUs over 73 days of real exports from my company. 20.8% lower error than the best baseline, then reorder points.
+- [Invoice line classifier](https://fahm12.github.io/invoice-lines/). Paste the text of an Arabic invoice and it splits into title, header, item, total and footer.
+- [Car price model](https://fahm12.github.io/car-price-regression/). The trained model, exported and running in the page.
 
-| Project | What it does | The number |
-| --- | --- | --- |
-| [arabic-rag-chatbot](https://github.com/Fahm12/arabic-rag-chatbot) | Arabic document Q&A that cites the section behind every answer | hit@1 83%, hit@3 96%, MRR 0.898 on 54 labelled questions, 47 tests |
-| [arabic-invoice-extractor](https://github.com/Fahm12/arabic-invoice-extractor) | Arabic PDF invoices to validated Excel and JSON | 50 tests; every line, the VAT and the total are checked against the invoice's own arithmetic |
-| [retail-sales-forecasting](https://github.com/Fahm12/retail-sales-forecasting) | Daily SKU demand against honest baselines | WAPE 0.718 against 0.906 for the best baseline, 20.8% lower error, 28 tests |
+The bigger repos, with the numbers and the limits in each README:
 
-**Also here**
+- [arabic-rag-chatbot](https://github.com/Fahm12/arabic-rag-chatbot). Answers Arabic questions from a company's documents and cites the section behind each answer. hit@1 83%, hit@3 96% on 54 labelled questions, 47 tests.
+- [bank-reconciliation](https://github.com/Fahm12/bank-reconciliation). Matches a bank statement to the ledger and explains every line that does not match. 96% of the true pairs matched, 40 tests.
+- [arabic-invoice-extractor](https://github.com/Fahm12/arabic-invoice-extractor). Arabic PDF invoices to checked Excel and JSON, with the invoice's own arithmetic checked line by line. 50 tests.
+- [three-way-match](https://github.com/Fahm12/three-way-match). Purchase order, goods receipt and invoice matched up, including what happens when the supplier writes the item name their own way.
+- [forecast-split-audit](https://github.com/Fahm12/forecast-split-audit). One demand model under three splits and two leaked feature sets, and which of those numbers you can actually believe.
 
-- [ar-tafqeet](https://github.com/Fahm12/ar-tafqeet): amounts spelled in Arabic words for invoices and cheques, 22 tests
-- [ar-clean](https://github.com/Fahm12/ar-clean): Arabic-Indic digits, money cells, dates and Arabic text cleaned before analysis, 64 tests
-- [retail-sales-sql](https://github.com/Fahm12/retail-sales-sql): star schema, reorder-point view and ABC analysis in SQL
-- [pos-excel-reports](https://github.com/Fahm12/pos-excel-reports): POS exports to seven verified Excel accounting sheets, 24 tests
-- [bank-reconciliation](https://github.com/Fahm12/bank-reconciliation): matches a bank statement to the ledger and explains every line that does not match, 40 tests
-- [arabic-sentiment](https://github.com/Fahm12/arabic-sentiment): the code behind the sentiment demo, 7 tests and a training script that prints the numbers
+Smaller pieces: [ar-clean](https://github.com/Fahm12/ar-clean) for Arabic-Indic digits, money cells and dates; [ar-tafqeet](https://github.com/Fahm12/ar-tafqeet) for amounts spelled in Arabic words on invoices and cheques; [pos-excel-reports](https://github.com/Fahm12/pos-excel-reports) for turning POS exports into the seven sheets accounting asks for; [retail-sales-sql](https://github.com/Fahm12/retail-sales-sql) for the same sales data in SQL.
 
-**How these are built.** The three above ship with tests and a README that states the problem, the approach and the measured numbers, and says what the tool does not do.
+Longer write-ups with screenshots: https://fahm12.github.io/
 
-Python, pandas, scikit-learn, SQL, FastAPI. Arabic and English.
+Python, pandas, scikit-learn, SQL. Arabic and English.
